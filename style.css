@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #222;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+#game-area {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #333;
+    border-radius: 0;
+    box-shadow: none;
+    z-index: 1;
+}
+#player {
+    position: absolute;
+    left: 20px;
+    top: 130px;
+    width: 40px;
+    height: 40px;
+    background: #e74c3c;
+    border-radius: 50%;
+    transition: left 0.2s;
+}
+#goal {
+    position: absolute;
+    right: 20px;
+    top: 120px;
+    width: 60px;
+    height: 60px;
+    background: #2ecc40;
+    border-radius: 50%;
+    line-height: 60px;
+    font-weight: bold;
+}
+#status {
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+#start-btn {
+    margin-top: 30px;
+    padding: 10px 30px;
+    font-size: 1em;
+    background: #e67e22;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#start-btn:disabled {
+    background: #888;
+    cursor: not-allowed;
+}
